@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1060" height="344" viewBox="0 0 530 172" role="img" aria-labelledby="title desc">
+  <title id="title">Reno NV · Growing the constellation</title>
+  <desc id="desc">All twelve edges of the thirteen-star random friend tree.</desc>
+
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#141338"/><stop offset="1" stop-color="#443276"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#ffbb60" stop-opacity=".75"/><stop offset="1" stop-color="#f5933c" stop-opacity="0"/></radialGradient>
+    <g id="star" stroke="none">
+      <circle r="18" fill="url(#halo)"/>
+      <path fill="#ffc070" d="M-1-9h2v5h3v3h4v2H4v3H1v5h-2V4h-3V1h-4v-2h4v-3h3z"/>
+      <path fill="#fffbd9" d="M-2-5h4v3h3v4H2v3h-4V2h-3v-4h3z"/>
+    </g>
+    <circle id="ring" r="14" stroke="#76f1ef" fill="none" stroke-width="3"/>
+    <circle id="dot" r="7" fill="#ff745d" stroke="#ffe3a6" stroke-width="2"/>
+  </defs>
+  <rect width="530" height="172" fill="url(#sky)" rx="8"/>
+  <path d="M366,114h1M175,87h1M384,0h1M456,16h1M160,110h1M194,151h1M31,72h1M1,13h1M63,87h1M192,105h1M376,95h1M425,124h1M60,139h2M528,156h1M247,18h1M150,132h1M469,19h1M295,21h1M0,49h1M362,15h2M150,130h1M381,21h1M34,54h1M42,107h1M8,156h2M279,116h1M452,120h1M16,68h1M60,0h1M261,124h1M33,43h1M505,163h2M238,161h1M300,34h1M19,82h1M338,142h1M202,42h1M142,129h2M518,18h1M55,71h1M235,106h1M288,94h1M150,34h2M84,73h1M432,112h1M70,25h1M179,93h1M426,43h1M476,48h2M319,14h1M4,123h1M209,3h1M405,57h1M72,70h2M84,110h1M454,39h1M391,68h1M474,29h1M29,64h2M526,92h1M383,7h1M487,131h1M80,62h1M474,165h1M529,133h2M274,55h1M266,3h1M147,39h1M169,153h1M313,38h1M106,119h1M330,5h1M498,95h1M287,19h2M429,88h1M70,159h1M195,36h1M274,102h1M134,42h1M122,155h1M448,140h1M61,6h1M387,25h1M80,13h1M435,159h1M346,162h1M291,58h2M318,84h1M306,33h1M140,63h1M145,77h1M505,105h1M26,91h1M48,40h1M92,117h1M479,61h1M189,70h1M138,147h1M337,122h1M450,25h1" stroke="#989dd7" stroke-width="1.2"/>
+  <g fill="none" stroke="#e9b090" stroke-width="1.8">
+    <path d="M257,86L172,52"/><use xlink:href="#star" x="257" y="86"/><use xlink:href="#star" x="172" y="52"/>
+    <g><path d="M257,86L265,28"/><use xlink:href="#star" x="265" y="28" /></g>
+    <g><path d="M257,86L331,55"/><use xlink:href="#star" x="331" y="55" /></g>
+    <g><path d="M331,55L397,92"/><use xlink:href="#star" x="397" y="92" /></g>
+    <g><path d="M257,86L196,129"/><use xlink:href="#star" x="196" y="129" /></g>
+    <g><path d="M196,129L138,108"/><use xlink:href="#star" x="138" y="108" /></g>
+    <g><path d="M138,108L87,145"/><use xlink:href="#star" x="87" y="145" /></g>
+    <g><path d="M257,86L302,137"/><use xlink:href="#star" x="302" y="137" /></g>
+    <g><path d="M397,92L456,76"/><use xlink:href="#star" x="456" y="76" /></g>
+    <g><path d="M172,52L122,70"/><use xlink:href="#star" x="122" y="70" /></g>
+    <g><path d="M456,76L493,33"/><use xlink:href="#star" x="493" y="33" /></g>
+    <g><path d="M87,145L37,126"/><use xlink:href="#star" x="37" y="126" /></g>
+  </g>
+</svg>
