@@ -1,77 +1,18 @@
-<p>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/reno-dawn.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/reno-dusk.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/reno-dawn.svg">
-    <img src="./assets/reno-dusk.svg" width="100%" alt="Can Uzay · Reno, Nevada. A 13-star constellation above an imagined view of Morrill Hall and Bora Mediterranean.">
-  </picture>
-</p>
+I’m **Can Uzay**. I’m building [Usta](https://getusta.com), which answers the phone for independent restaurants. This is one call:
 
-I’m **Can Uzay**. I founded [Orkhon](https://orkhon.ai/), where we build [Usta](https://getusta.com/), an AI manager for independent restaurants. It takes phone reservations at [Bora Mediterranean](https://boramediterranean.com/), the Turkish restaurant I co-own in Reno.
+<a href="https://getusta.com"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./assets/call-narrow-still.svg"><source media="(max-width: 960px)" srcset="./assets/call-narrow.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/call-still.svg"><img src="./assets/call.svg" width="100%" alt="One phone call, drawn with a single unbroken line. A phone rings and Usta picks up: “This call is recorded and handled by an AI assistant. Say ‘staff’ anytime to reach a person.” The caller’s voice settles into handwriting: two lamb wraps and a baklava for Ada. The sentence folds into an order. Usta reads it back with the total, $31, and asks: “Is that right?” The caller says yes. The order rings on a tablet in the kitchen, somebody taps Accept, and the line becomes a tick."></picture></a>
 
-### Selected work
+Ada and her order are made up. The steps are real: Usta says it’s an AI, reads the order and the total back, and leaves it to a person to accept. The line is orange while Usta is talking.
 
-<img align="left" width="48" src="./assets/commerce.png" alt="">
+*Usta* is Turkish for a master of a trade. This one is used and tested at [Bora Mediterranean](https://boramediterranean.com), a Turkish restaurant in Reno, Nevada, and made at [Orkhon](https://orkhon.ai), the AI lab I founded. I also study psychology at the University of Nevada, Reno.
 
-**[Universal Commerce Protocol](https://github.com/Universal-Commerce-Protocol/ucp)**\
-I expanded [payment tests](https://github.com/Universal-Commerce-Protocol/conformance/pull/185) and fixed [JSON example validation](https://github.com/Universal-Commerce-Protocol/ucp/pull/1211).
+### Other things I’ve worked on
 
-<img align="left" width="48" src="./assets/campus.png" alt="">
+- **[A number nobody knows exactly](https://github.com/uzay-eth/friend-tree-exponent).** Each newcomer to a network picks someone at random, then befriends one of that person’s friends. The number of people with two or more friends grows like n<sup>μ</sup>. My bounds put μ between 0.565714 and 0.565737, which rules out 17/30. The exact value is open. AI models helped a lot with the proofs, and no human referee has checked them.
+- **[Universal Commerce Protocol](https://ucp.dev).** An open standard for apps and AI agents that buy things. I’ve had [fixes merged](https://github.com/Universal-Commerce-Protocol/conformance/pulls?q=is%3Apr+is%3Amerged+author%3Auzay-eth) into its conformance tests, and two proposals of mine are open: [what’s in a case](https://github.com/Universal-Commerce-Protocol/ucp/issues/1060) and [which lot was recalled](https://github.com/Universal-Commerce-Protocol/ucp/issues/1236).
+- **[UNR Simulator](https://unrsimulator.com).** My campus, as a place you can walk around in a browser. Fan-made and unofficial.
+- **[A proof for Howard Cohl](https://github.com/uzay-eth/cohl-f4-identity).** He posted a formula on X and asked if anyone could prove it. This does, with checks you can run.
 
-**[UNR Simulator](https://github.com/uzay-eth/unrsimulator)** · [Enter campus ↗](https://unrsimulator.com/?play&at=Morrill%20Hall&time=16.8)\
-Explore a fan-built Reno campus on foot or by broom.
+I write at [canuzay.com](https://canuzay.com), in English [ve Türkçe](https://canuzay.com/tr/). Say hello at [hi@canuzay.com](mailto:hi@canuzay.com) or [@uzay_eth](https://x.com/uzay_eth).
 
-<img align="left" width="48" src="./assets/stars.png" alt="">
-
-**[Random friend trees](https://github.com/uzay-eth/friend-tree-exponent)** · [Preprint](https://github.com/uzay-eth/friend-tree-exponent/blob/main/paper/friend-tree-exponent.pdf)\
-Could the core growth exponent be 17/30? [Check the bounds](https://github.com/uzay-eth/friend-tree-exponent#check-it-yourself).
-
-<img align="left" width="48" src="./assets/proof.png" alt="">
-
-**[Cohl’s Appell F₄ identity](https://github.com/uzay-eth/cohl-f4-identity)** · [Proof](https://github.com/uzay-eth/cohl-f4-identity/blob/main/proof.md)\
-A proof via Jacobi polynomials and [six runnable checks](https://github.com/uzay-eth/cohl-f4-identity#how-to-check).
-
-<details>
-<summary><strong>What does a restaurant have to do with UCP?</strong></summary>
-
-A kitchen gets two cases of the same ingredient. A supplier recalls one lot. Which case should the kitchen set aside?
-
-I proposed a way to [link recall notices to delivered lots](https://github.com/Universal-Commerce-Protocol/ucp/issues/1236). I also proposed [pack counts and drained weights](https://github.com/Universal-Commerce-Protocol/ucp/issues/1060) so buyers can compare what’s in each case.
-
-</details>
-
-<details>
-<summary><strong>Why are those 13 stars connected?</strong></summary>
-
-*Uzay* means *space* in Turkish. The constellation above is a [random friend tree](https://github.com/uzay-eth/friend-tree-exponent).
-
-Start with two connected stars. Pick a star at random (the ring), then one of its neighbors at random (the coral dot). Attach a new star to that neighbor. Repeat.
-
-<p>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/constellation-still.svg">
-    <img src="./assets/constellation.svg" width="530" alt="Eleven new stars join the first pair, one at a time, to form the tree in the banner.">
-  </picture>
-</p>
-
-The stars are placed by hand. Run this in Python to reproduce all 12 connections.
-
-```python
-from random import Random
-
-rng = Random("Reno NV")
-tree = [[1], [0]]
-print(0, "—", 1)
-for star in range(2, 13):
-    pick = rng.randrange(star)
-    friend = rng.choice(tree[pick])
-    tree[friend].append(star)
-    tree.append([friend])
-    print(friend, "—", star)
-```
-
-</details>
-
----
-
-[canuzay.com](https://canuzay.com/) · [Writing](https://canuzay.com/#writing) · [Türkçe](https://canuzay.com/tr/) · [Email](mailto:hi@canuzay.com)
+The line in the picture is a single SVG path, with the same points from the first ring to the tick. [This script](./src/call.py) moves them.
